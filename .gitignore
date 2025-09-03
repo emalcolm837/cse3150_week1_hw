@@ -1,0 +1,4 @@
+math_program
+*.o
+*.exe
+*.DS_Store
